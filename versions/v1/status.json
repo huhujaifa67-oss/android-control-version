@@ -1,1 +1,12 @@
 
+{
+  "enabled": true,
+  "mode": "allowlist",
+  "allowed": [],
+  "blocked": [],
+  "blocked_message": "Send your ID to the Telegram bot to activate.",
+  "blocked_message_bn": "আপনার ID চালু করতে টেলিগ্রাম বটে পাঠান।",
+  "message": "",
+  "message_bn": "",
+  "user_messages": {}
+}
