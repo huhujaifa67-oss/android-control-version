@@ -1,6 +1,6 @@
 # IMRAN Extraction Control
 
-Central control repository for all IMRAN Extraction versions.
+Central control repository for all IMRAN Uploader versions.
 
 ## Main Control
 
