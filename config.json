@@ -1,5 +1,5 @@
 {
-  "project": "IMRAN Uploader Control",
+  "project": "IMRAN Extraction Control",
   "schema_version": 1,
   "default_mode": "allowlist",
   "versions_directory": "versions",
