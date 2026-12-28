@@ -1,6 +1,8 @@
 {
   "enabled": true,
-  "allowed": ["IMR1-F5VD-PRD6","IMR1-F5YS-UQPA"],
+  "allowed": ["IMR1-F5VD-PRD6","IMR1-F5YS-UQPA",
+    "IMR1-AM4F-TTAN"
+  ],
   "blocked": [],
 
   "blocked_message": "Send your method ID to the Telegram bot",
