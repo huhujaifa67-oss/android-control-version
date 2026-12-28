@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "allowed": [],
+  "allowed": ["IMR1-F5VD-PRD6"],
   "blocked": [],
 
   "blocked_message": "Send your method ID to the Telegram bot",
