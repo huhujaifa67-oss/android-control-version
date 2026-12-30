@@ -6,7 +6,7 @@
 
   "blocked_message": "Send your method ID to the Telegram bot",
   "blocked_message_bn": "আপনার মেথডের আইডি টি টেলিগ্রাম বটে পাঠান",
-  "blocked_color": "default",
+  "blocked_color": "red",
 
   "banned_message": "",
   "banned_message_bn": "",
