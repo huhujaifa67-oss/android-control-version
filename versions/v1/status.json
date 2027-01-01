@@ -5,7 +5,6 @@
 
   "blocked_message": "To activate your method, send the ID in the method to the Telegram bot",
   "blocked_message_bn": "✰ আপনার মেথড চালু করতে, মেথডে থাকা আইডি টি টেলিগ্রাম বটে পাঠান।",
-  "links": {",
   "blocked_color": "red",
 
   "banned_message": "",
