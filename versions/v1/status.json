@@ -1,9 +1,7 @@
 {
   "enabled": true,
   "allowed": [
-    "IMR1-F5VD-PRD6",
-    "IMR1-JHUR-3XQR",
-    "IMR1-BXVT-D5Z5"
+    ""
   ],
   "blocked": [],
   "blocked_message": "To activate your method, send the ID in the method to the Telegram bot",
